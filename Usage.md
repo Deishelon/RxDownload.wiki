@@ -6,6 +6,13 @@
 val mission = Mission(URL, FILE_NAME, SAVE_PATH, IS_OVERRIDE)
 ```
 
+#### Overwrite existing file
+You can set `overwrite` flag to true, which will explicitly re-download the file, otherwise, if the file already exists - Success will be returned
+
+#### PendingIntent
+You can pass a PendingIntent to a Mission, so that if you enabled notifications & provised a custom Implimentation for it -> you can set an action for your notification click.
+
+
 ### Step 2. Subscribe to the mission updates (multiple calls do not cause to start download more than once)
 
 ```
